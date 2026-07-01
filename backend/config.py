@@ -32,8 +32,11 @@ class Settings:
 
     # CORS
     CORS_ORIGINS: list = os.getenv(
-        "CORS_ORIGINS", "http://localhost:5173,http://127.0.0.1:5173"
-    ).split(",")
+    "CORS_ORIGINS",
+    "http://localhost:5173,"
+    "http://127.0.0.1:5173,"
+    "https://paper-explainer-1.onrender.com",
+).split(",")
 
     # Misc
     MIN_EXTRACTED_TEXT_CHARS: int = 200  # below this we assume scanned/empty PDF
